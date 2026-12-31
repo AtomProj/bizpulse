@@ -1,0 +1,23 @@
+# Секреты и локальные настройки — НИКОГДА не коммитить!
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
